@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#26010d"/>
+
+  <!-- upper circular field -->
+  <ellipse cx="256" cy="28" rx="286" ry="214" fill="#00384f"/>
+  <ellipse cx="256" cy="34" rx="286" ry="214" fill="#00384f"/>
+
+  <!-- upper mint leaf -->
+  <g transform="rotate(-42 256 112)">
+    <ellipse cx="256" cy="112" rx="70" ry="122" fill="#50e4bf"/>
+    <rect x="252" y="28" width="8" height="168" rx="4" fill="#053c41"/>
+  </g>
+
+  <!-- lower circular field -->
+  <ellipse cx="256" cy="512" rx="286" ry="278" fill="#00384f"/>
+
+  <!-- lower mint leaf -->
+  <g transform="rotate(-42 256 350)">
+    <ellipse cx="256" cy="350" rx="112" ry="205" fill="#50e4bf"/>
+    <rect x="252" y="176" width="8" height="348" rx="4" fill="#053c41"/>
+  </g>
+</svg>
