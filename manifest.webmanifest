@@ -1,0 +1,30 @@
+{
+  "name": "SteadyLeaf - Invest Smart. Grow Wise.",
+  "short_name": "SteadyLeaf",
+  "description": "Free educational Financial Freedom & Retirement simulator for India and NRIs. Invest Smart. Grow Wise.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06120e",
+  "theme_color": "#06120e",
+  "categories": [
+    "finance",
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
